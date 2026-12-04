@@ -1,0 +1,72 @@
+### Получить все заказы
+GET http://localhost:5164/api/orders
+
+### Получить заказ по ID
+GET http://localhost:5164/api/orders/1
+
+### Создать заказ
+POST http://localhost:5164/api/orders
+Content-Type: application/json
+
+{
+    "orderDate": "2026-12-04T10:00:00",
+    "totalAmount": 1500,
+    "status": "Новый",
+    "customerId": 1,
+    "employeeId": 1
+}
+
+### Создать покупателя
+POST http://localhost:5164/api/customers
+Content-Type: application/json
+
+{
+    "firstName": "Иван",
+    "lastName": "Иванов",
+    "phone": "+79990000001",
+    "email": "ivanov@example.com"
+}
+
+### Создать сотрудника
+POST http://localhost:5164/api/employees
+Content-Type: application/json
+
+{
+    "firstName": "Пётр",
+    "lastName": "Петров",
+    "position": "Менеджер",
+    "phone": "+79990000002"
+}
+
+
+### Создать заказ
+POST http://localhost:5164/api/orders
+Content-Type: application/json
+
+{
+    "orderDate": "2026-12-04T10:00:00",
+    "totalAmount": 1500,
+    "status": "Новый",
+    "customerId": 1,
+    "employeeId": 1
+}
+
+### Получить заказ по ID
+GET http://localhost:5164/api/orders/2
+
+
+### Обновить заказ
+PUT http://localhost:5164/api/orders/2
+Content-Type: application/json
+
+{
+    "id": 2,
+    "orderDate": "2026-12-04T10:00:00",
+    "totalAmount": 2000,
+    "status": "Оплачен",
+    "customerId": 1,
+    "employeeId": 1
+}
+
+### Удалить заказ
+DELETE http://localhost:5164/api/orders/2

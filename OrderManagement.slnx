@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OrderManagement.API/OrderManagement.API.csproj" />
+  <Project Path="OrderManagement.BLL/OrderManagement.BLL.csproj" />
+  <Project Path="OrderManagement.DAL/OrderManagement.DAL.csproj" />
+</Solution>
